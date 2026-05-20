@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="ro" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VaraActivă - Ghidul de Joburi de Vară pentru Elevi (Clasele IX-XII)</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        summer: {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            200: '#fde68a',
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                            DEFAULT: '#fbbf24'
+                        },
+                        brand: {
+                            50: '#eef2ff',
+                            100: '#e0e7ff',
+                            500: '#6366f1',
+                            600: '#4f46e5',
+                            700: '#4338ca',
+                            900: '#312e81',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #e0e7ff 0%, #fffbeb 50%, #fef3c7 100%);
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #4f46e5, #ec4899, #f59e0b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-slate-800 gradient-bg min-h-screen">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="sticky top-0 z-50 glass-card transition-all duration-300 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center gap-2">
+                    <span class="text-2xl">☀️</span>
+                    <span class="font-display font-extrabold text-xl tracking-tight text-brand-900">Vara<span class="text-amber-500">Activă</span></span>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#idei-joburi" class="text-sm font-semibold text-slate-600 hover:text-brand-600 transition-colors">Idei Joburi</a>
+                    <a href="#quiz" class="text-sm font-semibold text-slate-600 hover:text-brand-600 transition-colors">Quiz Cariere</a>
+                    <a href="#cv-builder" class="text-sm font-semibold text-slate-600 hover:text-brand-600 transition-colors">Generator CV</a>
+                    <a href="#interviu" class="text-sm font-semibold text-slate-600 hover:text-brand-600 transition-colors">Simulator Interviu</a>
+                    <a href="#legal" class="text-sm font-semibold text-slate-600 hover:text-brand-600 transition-colors">Ghid Legal</a>
+                </div>
+                <div>
+                    <a href="#quiz" class="inline-flex items-center justify-center px-4 py-2 text-sm font-bold text-white bg-brand-600 hover:bg-brand-700 active:bg-brand-800 rounded-full shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+                        Găsește Jobul Perfect
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="relative overflow-hidden py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-brand-100 text-brand-700 mb-6">
+                        🚀 Ediția Specială Vacanța de Vară 2026
+                    </span>
+                    <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl text-slate-900 leading-tight">
+                        Transformă-ți vara într-o <span class="text-gradient">super aventură</span> financiară!
+                    </h1>
+                    <p class="mt-6 text-lg sm:text-xl text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        Ești elev în clasa a IX-a, X-a, XI-a sau a XII-a? Află cum să faci proprii tăi bani legal, să îți construiești primul CV fără experiență și să treci cu brio de primul tău interviu.
+                    </p>
+                    <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#quiz" class="px-8 py-4 bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold rounded-2xl shadow-lg hover:shadow-xl transition-all text-center">
+                            🎯 Fă testul de personalitate
+                        </a>
+                        <a href="#idei-joburi" class="px-8 py-4 bg-white/80 border border-slate-200 hover:bg-white text-slate-700 font-semibold rounded-2xl shadow-sm transition-all text-center">
+                            🔎 Explorează Joburile
+                        </a>
+                    </div>
+                    
+                    <!-- Quick Stats Badges -->
+                    <div class="mt-12 pt-8 border-t border-slate-200/60 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0">
+                        <div>
+                            <span class="block text-2xl font-bold text-brand-600 font-display">15+</span>
+                            <span class="text-xs text-slate-500 font-medium">Idei de Joburi</span>
+                        </div>
+                        <div>
+                            <span class="block text-2xl font-bold text-emerald-600 font-display">100%</span>
+                            <span class="text-xs text-slate-500 font-medium">Garantat Legal</span>
+                        </div>
+                        <div>
+                            <span class="block text-2xl font-bold text-amber-500 font-display">0 exp</span>
+                            <span class="text-xs text-slate-500 font-medium">Pregătit pentru începători</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:col-span-5 relative">
+                    <!-- Premium Interactive Dashboard Graphic -->
+                    <div class="glass-card rounded-3xl p-6 shadow-2xl relative border-slate-200/50">
+                        <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-4">
+                            <div class="flex items-center gap-2">
+                                <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+                                <span class="w-3 h-3 rounded-full bg-amber-500"></span>
+                                <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+                            </div>
+                            <span class="text-xs text-slate-400 font-mono">dashboard_elev.exe</span>
+                        </div>
+                        
+                        <!-- Quick Card: Benefits -->
+                        <div class="space-y-4">
+                            <h3 class="font-display font-bold text-lg text-slate-800">Ce câștigi lucrând vara asta?</h3>
+                            
+                            <div class="flex items-start gap-3 bg-brand-50 p-3.5 rounded-2xl">
+                                <div class="bg-brand-500 text-white rounded-lg p-1.5 mt-0.5">💰</div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-brand-900">Bani de buzunar</h4>
+                                    <p class="text-xs text-slate-600">Strânge singur fonduri pentru festivaluri, gadget-uri sau școala de șoferi.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3 bg-emerald-50 p-3.5 rounded-2xl">
+                                <div class="bg-emerald-500 text-white rounded-lg p-1.5 mt-0.5">🤝</div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-emerald-900">Networking & Prieteni</h4>
+                                    <p class="text-xs text-slate-600">Întâlnești oameni noi, colegi tineri și potențiali viitori angajatori.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3 bg-amber-50 p-3.5 rounded-2xl">
+                                <div class="bg-amber-500 text-white rounded-lg p-1.5 mt-0.5">💼</div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-amber-900">Super CV la absolvire</h4>
+                                    <p class="text-xs text-slate-600">Companiile adoră tinerii proactivi. Te vei remarca imediat în viitor!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- JOB RECOMMENDATIONS SECTION -->
+    <section id="idei-joburi" class="py-16 bg-white/50 border-y border-slate-200/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900">Idei Recomandate de Joburi de Vară</h2>
+                <p class="mt-4 text-slate-600">Filtrează joburile în funcție de personalitatea, abilitățile și programul tău favorit.</p>
+                
+                <!-- Category Filters -->
+                <div class="mt-8 flex flex-wrap justify-center gap-2">
+                    <button onclick="filterJobs('all')" id="btn-all" class="filter-btn active-btn px-5 py-2 rounded-full text-sm font-semibold transition-all shadow-sm bg-brand-600 text-white">
+                        Toate
+                    </button>
+                    <button onclick="filterJobs('remote')" id="btn-remote" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold transition-all shadow-sm bg-white border border-slate-200 text-slate-600 hover:bg-slate-50">
+                        💻 Remote / Digital
+                    </button>
+                    <button onclick="filterJobs('interaction')" id="btn-interaction" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold transition-all shadow-sm bg-white border border-slate-200 text-slate-600 hover:bg-slate-50">
+                        👥 Relații Clienți / Horeca
+                    </button>
+                    <button onclick="filterJobs('outdoor')" id="btn-outdoor" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold transition-all shadow-sm bg-white border border-slate-200 text-slate-600 hover:bg-slate-50">
+                        🌳 Activități în Aer Liber
+                    </button>
+                    <button onclick="filterJobs('academic')" id="btn-academic" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold transition-all shadow-sm bg-white border border-slate-200 text-slate-600 hover:bg-slate-50">
+                        📚 Creativ / Educațional
+                    </button>
+                </div>
+            </div>
+
+            <!-- Jobs Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="jobs-container">
+                
+                <!-- Job Card 1 -->
+                <div class="job-card glass-card rounded-2xl p-6 shadow-md border border-slate-100 hover:shadow-xl transition-all flex flex-col justify-between" data-category="remote">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-indigo-50 text-indigo-700 border border-indigo-100">💻 Remote / Digital</span>
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-50 text-amber-700 border border-amber-100">Clasele IX-XII</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Asistent Social Media</h3>
+                        <p class="text-sm text-slate-600 mb-4">Te ocupi de programarea postărilor, interacțiunea cu urmăritorii și editarea de clipuri scurte (TikTok, Reels) pentru branduri locale.</p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex items-center text-xs text-slate-500 gap-1.5">
+                                <span class="text-slate-400">💡 Abilități:</span> Creativitate, Operare smartphone, Instagram/TikTok.
+                            </div>
+                            <div class="flex items-center text-xs text-emerald-600 font-semibold gap-1.5">
+                                <span>💵 Câștig estimat:</span> 2.500 - 3.500 RON / lună
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xs text-slate-400 font-medium">Flexibil, 4-6h/zi</span>
+                        <button onclick="openJobDetails('Asistent Social Media', 'Ca asistent de social media pentru companii locale sau creatori de conținut, vei fi vocea din spatele ecranului. Avantajul major este lucrul de acasă sau din orice cafenea. Ai nevoie de un telefon bun, cunoștințe de bază în aplicații precum Canva sau CapCut și multă creativitate. Acest job îți oferă un portofoliu excelent pentru o viitoare carieră în Marketing!')" class="text-xs font-bold text-brand-600 hover:text-brand-800 transition-colors">Află Detalii →</button>
+                    </div>
+                </div>
+
+                <!-- Job Card 2 -->
+                <div class="job-card glass-card rounded-2xl p-6 shadow-md border border-slate-100 hover:shadow-xl transition-all flex flex-col justify-between" data-category="interaction">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-100">👥 Clienți / Horeca</span>
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-50 text-amber-700 border border-amber-100">Min. 16 Ani (Clasele X-XII)</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Promoter Evenimente / Brand</h3>
+                        <p class="text-sm text-slate-600 mb-4">Distribuire de mostre, oferire de pliante informative la intrarea magazinelor sau în cadrul festivalurilor de vară.</p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex items-center text-xs text-slate-500 gap-1.5">
+                                <span class="text-slate-400">💡 Abilități:</span> Comunicativitate sporită, Energie, Charismă.
+                            </div>
+                            <div class="flex items-center text-xs text-emerald-600 font-semibold gap-1.5">
+                                <span>💵 Câștig estimat:</span> 25-35 RON / oră
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xs text-slate-400 font-medium">Part-time / Weekend-uri</span>
+                        <button onclick="openJobDetails('Promoter Evenimente', 'Jobul de promoter este ideal dacă ești o persoană extravertită căreia nu îi este rușine să inițieze o conversație. Lucrezi de regulă în supermarketuri mari, mall-uri sau în cadrul festivalurilor și evenimentelor stradale. Primești un training gratuit de la agenția de publicitate și ai ocazia să exersezi abilitățile de persuasiune și vânzări, esențiale în orice domeniu profesional.')" class="text-xs font-bold text-brand-600 hover:text-brand-800 transition-colors">Află Detalii →</button>
+                    </div>
+                </div>
+
+                <!-- Job Card 3 -->
+                <div class="job-card glass-card rounded-2xl p-6 shadow-md border border-slate-100 hover:shadow-xl transition-all flex flex-col justify-between" data-category="outdoor">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-50 text-amber-700 border border-amber-100">🌳 Aer Liber</span>
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-50 text-amber-700 border border-amber-100">Clasele IX-XII</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Pet Sitter / Dog Walker</h3>
+                        <p class="text-sm text-slate-600 mb-4">Plimbarea câinilor pe timp de vară sau îngrijirea lor în timp ce stăpânii sunt plecați în concedii. Un job cu multă dragoste!</p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex items-center text-xs text-slate-500 gap-1.5">
+                                <span class="text-slate-400">💡 Abilități:</span> Iubire de animale, Responsabilitate, Răbdare.
+                            </div>
+                            <div class="flex items-center text-xs text-emerald-600 font-semibold gap-1.5">
+                                <span>💵 Câștig estimat:</span> 20 - 40 RON / plimbare
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xs text-slate-400 font-medium">Program extrem de flexibil</span>
+                        <button onclick="openJobDetails('Pet Sitter / Dog Walker', 'Dacă iubești animalele de companie, acesta este cel mai plăcut mod de a face bani. Mulți oameni caută elevi responsabili care să aibă grijă de pisicile sau câinii lor cât ei sunt plecați în vacanță. Îți poți crea un profil pe platforme specializate sau poți oferi acest serviciu vecinilor din bloc sau comunitate. Îți garantează mișcare în aer liber și multă distracție!')" class="text-xs font-bold text-brand-600 hover:text-brand-800 transition-colors">Află Detalii →</button>
+                    </div>
+                </div>
+
+                <!-- Job Card 4 -->
+                <div class="job-card glass-card rounded-2xl p-6 shadow-md border border-slate-100 hover:shadow-xl transition-all flex flex-col justify-between" data-category="interaction">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-100">👥 Clienți / Horeca</span>
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-50 text-amber-700 border border-amber-100">Min. 16 Ani (Clasele X-XII)</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Ajutor de Barista / Cafenea</h3>
+                        <p class="text-sm text-slate-600 mb-4">Prepari băuturi răcoritoare, cafele simple, debarasezi mesele și primești clienții cu un zâmbet în locații primitoare.</p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex items-center text-xs text-slate-500 gap-1.5">
+                                <span class="text-slate-400">💡 Abilități:</span> Atenție la detalii, Seriozitate, Lucru în echipă.
+                            </div>
+                            <div class="flex items-center text-xs text-emerald-600 font-semibold gap-1.5">
+                                <span>💵 Câștig estimat:</span> 2.800 - 3.800 RON + Tips
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xs text-slate-400 font-medium">Schimburi de 6 ore</span>
+                        <button onclick="openJobDetails('Ajutor de Barista', 'Cafenelele sunt în continuă căutare de personal de sprijin pe timpul verii. Vei învăța secretele cafelei de specialitate, vei prelua comenzi și vei gestiona fluxul de clienți. Este o ocazie excelentă de a te disciplina și de a învăța cum funcționează o mică afacere. Tips-ul (bacșișul) zilnic poate fi un stimulent financiar suplimentar considerabil!')" class="text-xs font-bold text-brand-600 hover:text-brand-800 transition-colors">Află Detalii →</button>
+                    </div>
+                </div>
+
+                <!-- Job Card 5 -->
+                <div class="job-card glass-card rounded-2xl p-6 shadow-md border border-slate-100 hover:shadow-xl transition-all flex flex-col justify-between" data-category="academic">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-rose-50 text-rose-700 border border-rose-100">📚 Creativ / Educațional</span>
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-50 text-amber-700 border border-amber-100">Clasele XI-XII</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Animator Petreceri Copii / Tabere</h3>
+                        <p class="text-sm text-slate-600 mb-4">Ghidezi jocurile pentru cei mici, te costumezi în personajele lor preferate și întreții atmosfera la evenimente private sau tabere.</p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex items-center text-xs text-slate-500 gap-1.5">
+                                <span class="text-slate-400">💡 Abilități:</span> Spirit ludic, Actorie, Răbdare, Empatie.
+                            </div>
+                            <div class="flex items-center text-xs text-emerald-600 font-semibold gap-1.5">
+                                <span>💵 Câștig estimat:</span> 150 - 250 RON / eveniment
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xs text-slate-400 font-medium">În general weekend, flexibil</span>
+                        <button onclick="openJobDetails('Animator Copii', 'Dacă iubești copiii și ai o fire de actor, jobul de animator este extrem de distractiv și bine plătit. Agențiile oferă costume, face-painting și recuzită. Tot ce trebuie să faci este să menții buna dispoziție a copiilor prin jocuri interactive. Te ajută enorm să-ți dezvolți abilitățile de public speaking și management de grup!')" class="text-xs font-bold text-brand-600 hover:text-brand-800 transition-colors">Află Detalii →</button>
+                    </div>
+                </div>
+
+                <!-- Job Card 6 -->
+                <div class="job-card glass-card rounded-2xl p-6 shadow-md border border-slate-100 hover:shadow-xl transition-all flex flex-col justify-between" data-category="remote">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-indigo-50 text-indigo-700 border border-indigo-100">💻 Remote / Digital</span>
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-50 text-amber-700 border border-amber-100">Clasele XI-XII</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Editor Video Junior</h3>
+                        <p class="text-sm text-slate-600 mb-4">Editarea și prelucrarea clipurilor video simple de prezentare, adăugare de subtitrări și efecte de bază în Premiere, CapCut sau DaVinci.</p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex items-center text-xs text-slate-500 gap-1.5">
+                                <span class="text-slate-400">💡 Abilități:</span> Editare video de bază, Atenție estetică.
+                            </div>
+                            <div class="flex items-center text-xs text-emerald-600 font-semibold gap-1.5">
+                                <span>💵 Câștig estimat:</span> 50-100 RON / clip editat
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xs text-slate-400 font-medium">Plată pe proiect, remote</span>
+                        <button onclick="openJobDetails('Editor Video Junior', 'Pe măsură ce creatorii de conținut și micile firme își cresc prezența pe YouTube și Instagram, cererea de video-editori este uriașă. Dacă știi să montezi clipuri, să le potrivești pe ritm și să adaugi elemente grafice captivante, vei găsi rapid clienți. Îți dezvolți abilități extrem de valoroase în industria digitală modernă.')" class="text-xs font-bold text-brand-600 hover:text-brand-800 transition-colors">Află Detalii →</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE QUIZ SECTION -->
+    <section id="quiz" class="py-16 bg-gradient-to-r from-brand-900 via-indigo-950 to-slate-900 text-white relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-10">
+                <span class="px-3 py-1 bg-brand-500/30 text-brand-300 rounded-full text-xs font-semibold uppercase tracking-wider">Test Interactiv</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl mt-3 text-white">Ce Job de Vară ți se Potrivește?</h2>
+                <p class="text-indigo-200 mt-2">Răspunde la 5 întrebări rapide și îți spunem în ce direcție să îți cauți primul job.</p>
+            </div>
+
+            <div class="bg-white/10 backdrop-blur-md rounded-3xl p-6 sm:p-10 border border-white/10 shadow-2xl relative" id="quiz-box">
+                <!-- Progress bar -->
+                <div class="w-full bg-white/10 h-2 rounded-full mb-8 overflow-hidden">
+                    <div class="bg-amber-400 h-full w-1/5 transition-all duration-300" id="quiz-progress"></div>
+                </div>
+
+                <!-- Active Question Container -->
+                <div id="quiz-question-container">
+                    <span class="text-amber-400 font-mono text-xs uppercase" id="question-number">Întrebarea 1 din 5</span>
+                    <h3 class="font-display font-bold text-xl sm:text-2xl mt-2 mb-6" id="question-text">Cum preferi să îți petreci majoritatea timpului liber?</h3>
+                    
+                    <div class="space-y-4" id="quiz-options">
+                        <!-- Options generated dynamically -->
+                    </div>
+                </div>
+
+                <!-- Quiz Results Container (Hidden initially) -->
+                <div id="quiz-result" class="hidden text-center py-6">
+                    <span class="text-5xl">🎯</span>
+                    <h3 class="font-display font-extrabold text-2xl sm:text-3xl mt-4 mb-2 text-amber-300" id="result-title">Profilul tău: Creativul Digital</h3>
+                    <p class="text-indigo-100 max-w-lg mx-auto mb-6 text-sm sm:text-base leading-relaxed" id="result-desc">Îți place să lucrezi pe calculator sau telefon, ești mereu la curent cu tendințele și ai un spirit artistic bine dezvoltat.</p>
+                    
+                    <div class="bg-white/5 rounded-2xl p-4 max-w-md mx-auto mb-8 border border-white/10 text-left">
+                        <span class="text-xs text-amber-400 font-bold block mb-1">💡 Joburi potrivite ție:</span>
+                        <ul class="text-sm list-disc pl-5 space-y-1 text-slate-200" id="result-list">
+                            <li>Asistent Social Media</li>
+                            <li>Editor Video Junior</li>
+                            <li>Copywriter sau Graphic Designer începător</li>
+                        </ul>
+                    </div>
+                    
+                    <button onclick="resetQuiz()" class="px-6 py-3 bg-white text-brand-900 font-bold rounded-xl shadow-md hover:bg-slate-100 transition-all">
+                        Refă Testul
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE CV BUILDER -->
+    <section id="cv-builder" class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="px-3 py-1 bg-emerald-100 text-emerald-800 rounded-full text-xs font-semibold">Instrument Practic</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2">Generează-ți primul CV în 5 minute</h2>
+                <p class="mt-4 text-slate-600">Nu ai experiență? Nicio problemă! Noi te ajutăm să evidențiezi materiile preferate, voluntariatul, limbile străine și atitudinea ta proactivă.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                
+                <!-- Input Form (Left Side) -->
+                <div class="lg:col-span-5 bg-white rounded-3xl p-6 shadow-xl border border-slate-200/50 space-y-5">
+                    <h3 class="font-display font-bold text-xl text-slate-800 border-b border-slate-100 pb-2">Informații Personale & Educație</h3>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1">Nume Complet</label>
+                            <input type="text" id="cv-name" oninput="updateCV()" placeholder="ex. Popescu Andrei" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-brand-500 focus:outline-none">
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Telefon</label>
+                                <input type="text" id="cv-phone" oninput="updateCV()" placeholder="ex. 07xx xxx xxx" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-brand-500 focus:outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Email</label>
+                                <input type="email" id="cv-email" oninput="updateCV()" placeholder="ex. andrei@mail.com" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-brand-500 focus:outline-none">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1">Liceu și Clasa</label>
+                            <input type="text" id="cv-school" oninput="updateCV()" placeholder="ex. Colegiul Național 'Mihai Eminescu', Clasa a X-a" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-brand-500 focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1">Despre Mine / Obiectiv Profesional</label>
+                            <textarea id="cv-about" oninput="updateCV()" rows="3" placeholder="Sunt o persoană dinamică, doresc să lucrez ca promotor sau barista pe timpul verii pentru a-mi dezvolta abilitățile de lucru cu publicul..." class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-brand-500 focus:outline-none"></textarea>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1">Abilități Digitale & Personale</label>
+                            <input type="text" id="cv-skills" oninput="updateCV()" placeholder="ex. Comunicare, Editare Canva, Engleza (avansat), Lucru în echipă" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-brand-500 focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1">Voluntariat / Activități Extrașcolare</label>
+                            <textarea id="cv-extracurricular" oninput="updateCV()" rows="2" placeholder="ex. Voluntar în Asociația de Elevi, Organizator eveniment Ziua Liceului, Căpitan echipa de baschet..." class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-brand-500 focus:outline-none"></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live CV Preview & Download (Right Side) -->
+                <div class="lg:col-span-7 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm font-semibold text-slate-600 flex items-center gap-1.5">
+                            📊 Previzualizare în timp real:
+                        </span>
+                        <div class="flex gap-2">
+                            <button onclick="copyCV()" class="px-4 py-2 bg-slate-800 hover:bg-slate-900 text-white rounded-xl text-xs font-bold transition-all shadow-sm">
+                                Copiază CV Text
+                            </button>
+                            <button onclick="printCV()" class="px-4 py-2 bg-brand-600 hover:bg-brand-700 text-white rounded-xl text-xs font-bold transition-all shadow-sm">
+                                Printează / Salvează PDF
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PDF Template Target Area -->
+                    <div id="cv-preview-card" class="bg-white rounded-2xl p-8 shadow-2xl border border-slate-100 text-slate-800 relative min-h-[500px] flex flex-col justify-between">
+                        <div>
+                            <!-- CV Header -->
+                            <div class="border-b-2 border-brand-500 pb-4 mb-6">
+                                <h2 class="text-3xl font-display font-bold text-slate-900" id="preview-name">Nume Prenume</h2>
+                                <p class="text-brand-600 font-semibold text-sm mt-1">Elev dornic de afirmare în vacanța de vară</p>
+                                <div class="mt-3 flex flex-wrap gap-4 text-xs text-slate-500">
+                                    <span id="preview-phone">📞 Telefon: -</span>
+                                    <span id="preview-email">✉️ Email: -</span>
+                                    <span>📍 Disponibilitate: Iulie - Septembrie</span>
+                                </div>
+                            </div>
+
+                            <!-- CV Content Grid -->
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                                <div class="md:col-span-2 space-y-6">
+                                    <div>
+                                        <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest border-b border-slate-100 pb-1 mb-2">Despre Mine</h4>
+                                        <p class="text-sm text-slate-600 leading-relaxed" id="preview-about">Prezintă-te pe scurt în stânga, iar noi îți vom actualiza instant detaliile în acest format elegant.</p>
+                                    </div>
+
+                                    <div>
+                                        <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest border-b border-slate-100 pb-1 mb-2">Educație</h4>
+                                        <div class="text-sm text-slate-800 font-semibold" id="preview-school">Liceul tău</div>
+                                        <p class="text-xs text-slate-500 mt-1">Studiu teoretic și activități academice de bază.</p>
+                                    </div>
+
+                                    <div>
+                                        <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest border-b border-slate-100 pb-1 mb-2">Voluntariat & Activități</h4>
+                                        <p class="text-sm text-slate-600 leading-relaxed" id="preview-extracurricular">Activitățile extrașcolare dovedesc responsabilitate și inițiativă.</p>
+                                    </div>
+                                </div>
+
+                                <div class="space-y-6 bg-slate-50 p-4 rounded-xl border border-slate-100 h-fit">
+                                    <div>
+                                        <h4 class="text-xs font-bold text-slate-500 uppercase tracking-widest border-b border-slate-200 pb-1 mb-2">Abilități</h4>
+                                        <div class="text-xs text-slate-600 space-y-1.5" id="preview-skills">
+                                            <span>Setați abilitățile...</span>
+                                        </div>
+                                    </div>
+
+                                    <div>
+                                        <h4 class="text-xs font-bold text-slate-500 uppercase tracking-widest border-b border-slate-200 pb-1 mb-2">Puncte Tari</h4>
+                                        <ul class="text-xs text-slate-600 space-y-1 list-disc pl-4">
+                                            <li>Dornic de învățare</li>
+                                            <li>Lucru eficient sub timp</li>
+                                            <li>Serios și punctual</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 pt-4 border-t border-slate-100 text-center text-[10px] text-slate-400">
+                            CV realizat cu ajutorul platformei VaraActivă.ro
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERVIEW SIMULATOR SECTION -->
+    <section id="interviu" class="py-16 bg-white/40 border-t border-slate-200/50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="px-3 py-1 bg-violet-100 text-violet-800 rounded-full text-xs font-semibold">Exersează pentru succes</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2">Simulator Interviu de Angajare</h2>
+                <p class="mt-4 text-slate-600">Simulează o discuție de angajare pentru un job de vară. Află cum să răspunzi la întrebările dificile ale recrutorilor!</p>
+            </div>
+
+            <!-- Simulator Chat Interface -->
+            <div class="glass-card rounded-3xl p-6 shadow-xl border border-slate-200 max-w-2xl mx-auto">
+                <div class="flex items-center gap-3 border-b border-slate-100 pb-4 mb-4">
+                    <div class="relative">
+                        <span class="text-3xl">👩‍💼</span>
+                        <span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-emerald-500 border-2 border-white rounded-full"></span>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-slate-800 text-base">Alina - Specialist Resurse Umane</h4>
+                        <p class="text-xs text-slate-500">Activ acum (Gata să recruteze tineri talentați)</p>
+                    </div>
+                </div>
+
+                <!-- Chat Messages Body -->
+                <div class="space-y-4 h-72 overflow-y-auto pr-2 mb-6" id="chat-messages">
+                    <div class="flex items-start gap-2.5">
+                        <span class="text-2xl">👩‍💼</span>
+                        <div class="bg-slate-100 rounded-2xl rounded-tl-none p-3.5 max-w-[85%]">
+                            <p class="text-xs font-semibold text-slate-400 mb-1">Alina</p>
+                            <p class="text-sm text-slate-700">Salutare! Mă bucur că vrei să lucrezi cu noi în această vară. Spune-mi, te rog, de ce ai aplicat tocmai pentru un job de vară în detrimentul distracției zilnice?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chat Option Picker -->
+                <div class="space-y-2" id="chat-options-container">
+                    <!-- Dynamic option buttons go here -->
+                    <button onclick="pickInterviewOption(1, 'A')" class="w-full text-left p-3 rounded-2xl border border-slate-200 hover:border-brand-500 hover:bg-brand-50 text-slate-700 text-sm font-medium transition-all">
+                        🚀 "Vreau să îmi cumpăr propriul echipament sportiv și consider că experiența de lucru mă va ajuta mult în cariera viitoare."
+                    </button>
+                    <button onclick="pickInterviewOption(1, 'B')" class="w-full text-left p-3 rounded-2xl border border-slate-200 hover:border-brand-500 hover:bg-brand-50 text-slate-700 text-sm font-medium transition-all">
+                        💤 "Părinții mei m-au obligat să îmi caut ceva de lucru altfel îmi luau accesul la calculator."
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEGAL GUIDE SECTION -->
+    <section id="legal" class="py-16 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="px-3 py-1 bg-amber-500/20 text-amber-300 rounded-full text-xs font-semibold uppercase tracking-wider">Drepturile Tale Contează</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-3">Ghidul tău Legal în România (15 - 18 Ani)</h2>
+                <p class="mt-4 text-slate-300">Asigură-te că ești protejat de legislația muncii și că cunoști regulile esențiale.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Law Card 1 -->
+                <div class="bg-slate-800/60 border border-slate-700 p-6 rounded-2xl shadow-lg hover:border-slate-600 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/20 text-brand-400 flex items-center justify-center text-xl font-bold mb-4">🔞</div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Vârsta Minimă de Angajare</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Te poți angaja legal de la **16 ani**. O poți face și de la **15 ani**, dar exclusiv cu acordul scris al părinților sau al tutorilor legali, pe activități lejere.
+                    </p>
+                </div>
+
+                <!-- Law Card 2 -->
+                <div class="bg-slate-800/60 border border-slate-700 p-6 rounded-2xl shadow-lg hover:border-slate-600 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl font-bold mb-4">⏱️</div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Timpul de Lucru este Redus</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Pentru minorii sub 18 ani, programul maxim de lucru este de **6 ore pe zi** și **30 de ore pe săptămână** (fără ore suplimentare și fără lucru pe timp de noapte).
+                    </p>
+                </div>
+
+                <!-- Law Card 3 -->
+                <div class="bg-slate-800/60 border border-slate-700 p-6 rounded-2xl shadow-lg hover:border-slate-600 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-xl font-bold mb-4">📃</div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Contractul de Muncă Obligatoriu</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Nu lucra **niciodată fără un contract individual de muncă** (CIM)! Acesta îți garantează plata salariului și plata asigurărilor de sănătate și protecție socială.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Documents needed Callout -->
+            <div class="mt-12 bg-white/5 border border-white/10 p-6 sm:p-8 rounded-3xl max-w-3xl mx-auto flex flex-col sm:flex-row items-center gap-6 shadow-inner">
+                <span class="text-4xl">📂</span>
+                <div>
+                    <h4 class="font-display font-bold text-lg text-white mb-1">Actele necesare la angajare:</h4>
+                    <p class="text-sm text-slate-300">
+                        Buletinul (CI), Acordul părinților (pentru cei de 15 ani), Avizul medicului de familie (apt pentru muncă), și Adeverința de elev eliberată de secretariatul școlii.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JOB DETAILS MODAL -->
+    <div id="job-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/70 p-4 hidden backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl relative border border-slate-200 transform scale-95 transition-all duration-300" id="modal-box">
+            <button onclick="closeJobDetails()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 font-bold text-2xl transition-colors">&times;</button>
+            <h3 class="font-display font-extrabold text-2xl text-slate-900 mb-3" id="modal-title">Detalii Job</h3>
+            <p class="text-slate-600 text-sm leading-relaxed mb-6" id="modal-desc">Informații detaliate.</p>
+            <div class="flex justify-end gap-3">
+                <button onclick="closeJobDetails()" class="px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold rounded-xl text-sm transition-all">Închide</button>
+                <a href="#cv-builder" onclick="closeJobDetails()" class="px-5 py-2.5 bg-brand-600 hover:bg-brand-700 text-white font-bold rounded-xl text-sm transition-all">Generează CV pentru Job</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- NOTIFICATION SYSTEM (Replacement of alerts) -->
+    <div id="toast-notification" class="fixed bottom-5 right-5 z-50 bg-slate-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-slate-800 text-sm flex items-center gap-2 transform translate-y-20 opacity-0 transition-all duration-300">
+        <span id="toast-icon">✨</span>
+        <span id="toast-message">Succes!</span>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 md:col-span-2">
+                    <span class="font-display font-extrabold text-2xl tracking-tight text-white">Vara<span class="text-amber-500">Activă</span></span>
+                    <p class="mt-4 text-slate-400 max-w-sm text-sm">
+                        O resursă educațională deschisă și completă, creată cu scopul de a ghida și asigura securitatea tinerilor elevi care pornesc în primul lor drum profesional.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-sm font-semibold text-white uppercase tracking-wider mb-4">Secțiuni site</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#idei-joburi" class="hover:text-amber-400 transition-colors">Idei Joburi</a></li>
+                        <li><a href="#quiz" class="hover:text-amber-400 transition-colors">Quiz Cariere</a></li>
+                        <li><a href="#cv-builder" class="hover:text-amber-400 transition-colors">Generator CV</a></li>
+                        <li><a href="#interviu" class="hover:text-amber-400 transition-colors">Simulator Interviu</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-sm font-semibold text-white uppercase tracking-wider mb-4">Unde cauți joburi?</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><span class="text-slate-500 hover:text-slate-300 cursor-pointer">eJobs.ro (Secțiunea Junior)</span></li>
+                        <li><span class="text-slate-500 hover:text-slate-300 cursor-pointer">Hipost.ro (Tineri & Studenți)</span></li>
+                        <li><span class="text-slate-500 hover:text-slate-300 cursor-pointer">BestJobs.ro (Part-time)</span></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-900 pt-8 text-center text-xs text-slate-500">
+                <p>&copy; 2026 VaraActivă. Platformă gratuită dedicată orientării profesionale pentru elevii din clasele IX-XII.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // 1. Toast Notification Utility (Never use alert/confirm)
+        function showNotification(message, icon = '✨') {
+            const toast = document.getElementById('toast-notification');
+            const tMessage = document.getElementById('toast-message');
+            const tIcon = document.getElementById('toast-icon');
+            
+            tMessage.innerText = message;
+            tIcon.innerText = icon;
+            
+            // Slide & Fade In
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+            
+            // Hide after 3 seconds
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+                toast.classList.remove('translate-y-0', 'opacity-100');
+            }, 3000);
+        }
+
+        // 2. Job Filter Logic
+        function filterJobs(category) {
+            // Update Active Button styling
+            const buttons = document.querySelectorAll('.filter-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-brand-600', 'text-white');
+                btn.classList.add('bg-white', 'border', 'border-slate-200', 'text-slate-600', 'hover:bg-slate-50');
+            });
+            
+            const targetBtn = document.getElementById('btn-' + category);
+            if (targetBtn) {
+                targetBtn.classList.remove('bg-white', 'border', 'border-slate-200', 'text-slate-600', 'hover:bg-slate-50');
+                targetBtn.classList.add('bg-brand-600', 'text-white');
+            }
+
+            // Show / Hide cards
+            const cards = document.querySelectorAll('.job-card');
+            cards.forEach(card => {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // 3. Job Modal Detail Viewer
+        function openJobDetails(title, description) {
+            const modal = document.getElementById('job-modal');
+            const mTitle = document.getElementById('modal-title');
+            const mDesc = document.getElementById('modal-desc');
+            const mBox = document.getElementById('modal-box');
+            
+            mTitle.innerText = title;
+            mDesc.innerText = description;
+            
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                mBox.classList.remove('scale-95');
+                mBox.classList.add('scale-100');
+            }, 10);
+        }
+
+        function closeJobDetails() {
+            const modal = document.getElementById('job-modal');
+            const mBox = document.getElementById('modal-box');
+            
+            mBox.classList.remove('scale-100');
+            mBox.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 150);
+        }
+
+        // 4. Personality Career Quiz Logic
+        const quizData = [
+            {
+                question: "Cum preferi să îți petreci majoritatea timpului liber?",
+                options: [
+                    { text: "În fața PC-ului sau telefonului, editând, scriind sau desenând.", score: "creative" },
+                    { text: "Ieșind cu prietenii în cafenele, vorbind cu multă lume.", score: "social" },
+                    { text: "Făcând sport, activități în aer liber sau drumeții.", score: "outdoor" },
+                    { text: "Explicându-le colegilor temele la mate sau scriind poezii.", score: "academic" }
+                ]
+            },
+            {
+                question: "Dacă ai deschide o mică afacere de vară, care ar fi aceea?",
+                options: [
+                    { text: "Aș crea un magazin digital de postere sau servicii social media.", score: "creative" },
+                    { text: "O rulotă cu cafea de specialitate și limonadă rece pe plajă.", score: "social" },
+                    { text: "O agenție de plimbat câinii vecinilor din comunitate.", score: "outdoor" },
+                    { text: "Aș organiza un club de lectură sau cursuri pentru copii.", score: "academic" }
+                ]
+            },
+            {
+                question: "Care este materia ta preferată de la școală sau cea mai dragă activitate?",
+                options: [
+                    { text: "Informatica, Desenul sau Artele vizuale.", score: "creative" },
+                    { text: "Româna sau limbile străine unde dezbatem idei interesante.", score: "social" },
+                    { text: "Educația Fizică sau Geologia / Natura.", score: "outdoor" },
+                    { text: "Matematica, Istoria sau explicarea temelor pentru alții.", score: "academic" }
+                ]
+            },
+            {
+                question: "Care este principalul tău punct forte personal?",
+                options: [
+                    { text: "Atenția extraordinară la detalii și simțul estetic deosebit.", score: "creative" },
+                    { text: "Abilitatea de a mă împrieteni rapid și de a zâmbi în orice situație.", score: "social" },
+                    { text: "Rezistența fizică, punctualitatea și dragostea pentru animale.", score: "outdoor" },
+                    { text: "Răbdarea infinită și dorința de a explica clar diverse lucruri.", score: "academic" }
+                ]
+            },
+            {
+                question: "Ce aspect este cel mai important pentru tine la primul tău job?",
+                options: [
+                    { text: "Să pot lucra de oriunde, având un program total flexibil.", score: "creative" },
+                    { text: "Să mă aflu constant printre oameni pozitivi și dinamici.", score: "social" },
+                    { text: "Să fiu activ fizic, în mișcare continuă, nu blocat la birou.", score: "outdoor" },
+                    { text: "Să simt că îi ajut pe ceilalți să învețe sau să se distreze.", score: "academic" }
+                ]
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let scores = { creative: 0, social: 0, outdoor: 0, academic: 0 };
+
+        function loadQuizQuestion() {
+            const currentQuestion = quizData[currentQuestionIndex];
+            document.getElementById('question-number').innerText = `Întrebarea ${currentQuestionIndex + 1} din ${quizData.length}`;
+            document.getElementById('question-text').innerText = currentQuestion.question;
+            
+            // Update progress bar
+            const percent = ((currentQuestionIndex + 1) / quizData.length) * 100;
+            document.getElementById('quiz-progress').style.width = percent + '%';
+
+            const optionsContainer = document.getElementById('quiz-options');
+            optionsContainer.innerHTML = '';
+
+            currentQuestion.options.forEach(opt => {
+                const btn = document.createElement('button');
+                btn.className = "w-full text-left p-4 rounded-2xl bg-white/5 border border-white/15 hover:bg-white/10 hover:border-amber-400 text-slate-100 text-sm sm:text-base font-medium transition-all active:scale-[0.99]";
+                btn.innerText = opt.text;
+                btn.onclick = () => handleQuizAnswer(opt.score);
+                optionsContainer.appendChild(btn);
+            });
+        }
+
+        function handleQuizAnswer(scoreKey) {
+            scores[scoreKey]++;
+            currentQuestionIndex++;
+            if (currentQuestionIndex < quizData.length) {
+                loadQuizQuestion();
+            } else {
+                showQuizResults();
+            }
+        }
+
+        function showQuizResults() {
+            // Determine winner score category
+            let winnerCategory = 'creative';
+            let maxScore = -1;
+            for (const key in scores) {
+                if (scores[key] > maxScore) {
+                    maxScore = scores[key];
+                    winnerCategory = key;
+                }
+            }
+
+            document.getElementById('quiz-question-container').classList.add('hidden');
+            const resultBox = document.getElementById('quiz-result');
+            resultBox.classList.remove('hidden');
+
+            const title = document.getElementById('result-title');
+            const desc = document.getElementById('result-desc');
+            const list = document.getElementById('result-list');
+
+            if (winnerCategory === 'creative') {
+                title.innerText = "Profilul tău: Creativul Digital 💻";
+                desc.innerText = "Îți place mediul online, tehnologia și te simți în largul tău când creezi vizualuri, texte sau clipuri. Ești pregătit pentru joburi remote extrem de atractive.";
+                list.innerHTML = `
+                    <li>Asistent Social Media Manager (flexibil)</li>
+                    <li>Editor Video Junior pentru clipuri sociale</li>
+                    <li>Copywriter începător la agenții digitale</li>
+                `;
+            } else if (winnerCategory === 'social') {
+                title.innerText = "Profilul tău: Extravertitul Prietenos 👥";
+                desc.innerText = "Ești plin de viață, îți iei energia din interacțiunea cu oamenii și ai un dar nativ pentru vânzări și servicii excelente.";
+                list.innerHTML = `
+                    <li>Barista sau Ajutor de Barista în cafenele cochete</li>
+                    <li>Promoter evenimente și branduri stradale</li>
+                    <li>Ospătar / Ajutor ospătar pe terase</li>
+                `;
+            } else if (winnerCategory === 'outdoor') {
+                title.innerText = "Profilul tău: Exploratorul Activ 🌳";
+                desc.innerText = "Birourile plictisitoare te sperie. Îți place natura, activitatea fizică sustenabilă și ești un iubitor desăvârșit de animale și mediu.";
+                list.innerHTML = `
+                    <li>Dog Walker / Îngrijitor animale de companie</li>
+                    <li>Asistent organizare jocuri în parcuri de aventură</li>
+                    <li>Livrări lejere pe bicicletă în cartierul tău</li>
+                `;
+            } else if (winnerCategory === 'academic') {
+                title.innerText = "Profilul tău: Mentorul Empatic 📚";
+                desc.innerText = "Ai o minte agilă, pasiune pentru învățat și o răbdare rară de a le arăta și altora secretele materiilor tale preferate.";
+                list.innerHTML = `
+                    <li>Animator de tabără sau petreceri tematice pentru copii</li>
+                    <li>Meditații sau ajutor la teme pentru elevi de gimnaziu</li>
+                    <li>Asistent de birou sau bibliotecă școlară</li>
+                `;
+            }
+            
+            showNotification("Test completat! Ți-am găsit profilul potrivit.", "🎯");
+        }
+
+        function resetQuiz() {
+            currentQuestionIndex = 0;
+            scores = { creative: 0, social: 0, outdoor: 0, academic: 0 };
+            document.getElementById('quiz-question-container').classList.remove('hidden');
+            document.getElementById('quiz-result').classList.add('hidden');
+            loadQuizQuestion();
+        }
+
+        // 5. Dynamic CV Builder Realtime Logic
+        function updateCV() {
+            const name = document.getElementById('cv-name').value || "Nume Prenume";
+            const phone = document.getElementById('cv-phone').value || "Telefon: -";
+            const email = document.getElementById('cv-email').value || "Email: -";
+            const school = document.getElementById('cv-school').value || "Liceul tău, Clasa ta";
+            const about = document.getElementById('cv-about').value || "Prezintă-te pe scurt în stânga, iar noi îți vom actualiza instant detaliile în acest format elegant.";
+            const skillsVal = document.getElementById('cv-skills').value || "Setați abilitățile...";
+            const extracurricular = document.getElementById('cv-extracurricular').value || "Activitățile extrașcolare dovedesc responsabilitate și inițiativă.";
+
+            document.getElementById('preview-name').innerText = name;
+            document.getElementById('preview-phone').innerText = "📞 Telefon: " + phone;
+            document.getElementById('preview-email').innerText = "✉️ Email: " + email;
+            document.getElementById('preview-school').innerText = school;
+            document.getElementById('preview-about').innerText = about;
+            document.getElementById('preview-extracurricular').innerText = extracurricular;
+
+            // Split and format skills nicely in preview
+            const skillsContainer = document.getElementById('preview-skills');
+            skillsContainer.innerHTML = '';
+            const skillsArr = skillsVal.split(',');
+            skillsArr.forEach(skill => {
+                if (skill.trim() !== "") {
+                    const span = document.createElement('span');
+                    span.className = "block bg-slate-200 text-slate-800 text-[11px] px-2 py-1 rounded-md font-medium text-center";
+                    span.innerText = skill.trim();
+                    skillsContainer.appendChild(span);
+                }
+            });
+        }
+
+        // Print & Download Preview Area
+        function printCV() {
+            const printContent = document.getElementById('cv-preview-card').innerHTML;
+            const originalContent = document.body.innerHTML;
+
+            document.body.innerHTML = `
+                <div style="padding: 40px; background: white; max-width: 800px; margin: 0 auto; font-family: 'Inter', sans-serif;">
+                    ${printContent}
+                </div>
+            `;
+            window.print();
+            window.location.reload(); // Reload window to restore full site logic cleanly
+        }
+
+        // Clipboard copy backup mechanism
+        function copyCV() {
+            const name = document.getElementById('cv-name').value || "Nesecat";
+            const phone = document.getElementById('cv-phone').value || "Nesecat";
+            const email = document.getElementById('cv-email').value || "Nesecat";
+            const school = document.getElementById('cv-school').value || "Nesecat";
+            const about = document.getElementById('cv-about').value || "Nesecat";
+            const skills = document.getElementById('cv-skills').value || "Nesecat";
+            const extracurricular = document.getElementById('cv-extracurricular').value || "Nesecat";
+
+            const textCV = `
+==== CURRICULUM VITAE ====
+NUME: ${name}
+TELEFON: ${phone}
+EMAIL: ${email}
+EDUCAȚIE: ${school}
+
+DESPRE MINE:
+${about}
+
+ABILITĂȚI:
+${skills}
+
+ACTIVITĂȚI EXTRAȘCOLARE / VOLUNTARIAT:
+${extracurricular}
+
+Creat gratuit pe VaraActivă.ro
+            `;
+
+            const el = document.createElement('textarea');
+            el.value = textCV;
+            document.body.appendChild(el);
+            el.select();
+            document.execCommand('copy');
+            document.body.removeChild(el);
+
+            showNotification("CV-ul text a fost copiat în clipboard!", "📋");
+        }
+
+        // 6. Interactive Conversational Interview Simulator
+        const interviewSteps = [
+            {
+                question: "Super! A doua întrebare: Cum te comporți dacă ai de-a face cu un client extrem de supărat sau nemulțumit?",
+                options: [
+                    {
+                        text: "A. Îmi păstrez calmul, îl ascult politicos, îi dau dreptate și chem supervizorul dacă nu pot soluționa eu problema.",
+                        score: "good",
+                        feedback: "Excelent! Recrutorii caută maturitate și stăpânire de sine."
+                    },
+                    {
+                        text: "B. Îi spun direct că nu este vina mea și că nu ar trebui să se descarce pe mine.",
+                        score: "bad",
+                        feedback: "Ups... Defensivitatea poate crea conflicte și mai mari cu clienții."
+                    }
+                ]
+            },
+            {
+                question: "Ultima întrebare de test: Dacă apar priorități urgente diferite la locul de muncă, cum le prioritizezi?",
+                options: [
+                    {
+                        text: "A. Îmi fac o listă rapidă cu prioritățile echipei și le rezolv pe cele care blochează cel mai mult activitatea.",
+                        score: "good",
+                        feedback: "Perfect! Gândirea structurată arată capacitate de adaptare excelentă."
+                    },
+                    {
+                        text: "B. Le fac la întâmplare pe măsură ce mi se cere, ca să termin repede.",
+                        score: "bad",
+                        feedback: "Abordarea dezorganizată poate duce la erori costisitoare la job."
+                    }
+                ]
+            }
+        ];
+
+        let activeInterviewIndex = 0;
+
+        function pickInterviewOption(currentQuestionNum, choice) {
+            const chatBox = document.getElementById('chat-messages');
+            const optionsContainer = document.getElementById('chat-options-container');
+
+            // Find choice data
+            let stepData = activeInterviewIndex === 0 ? {
+                feedback: choice === 'A' ? "Minunat! Să dorești dezvoltare personală și independență financiară este cel mai bun răspuns." : "Sincer, dar probabil nu cel mai bun răspuns de dat unui angajator.",
+                score: choice === 'A' ? "good" : "bad"
+            } : interviewSteps[activeInterviewIndex - 1].options[choice === 'A' ? 0 : 1];
+
+            // Render student reply in chat
+            const userMsg = document.createElement('div');
+            userMsg.className = "flex items-start gap-2.5 justify-end";
+            userMsg.innerHTML = `
+                <div class="bg-brand-600 rounded-2xl rounded-tr-none p-3.5 max-w-[85%] text-white text-sm">
+                    <p class="text-xs font-semibold text-brand-100 mb-1">Tu</p>
+                    <p>${choice === 'A' ? 'Am ales opțiunea constructivă (A)' : 'Am ales opțiunea mai sinceră/impulsivă (B)'}</p>
+                </div>
+                <span class="text-2xl">🎓</span>
+            `;
+            chatBox.appendChild(userMsg);
+            chatBox.scrollTop = chatBox.scrollHeight;
+
+            // Render Recruiter feedback
+            setTimeout(() => {
+                const recruiterMsg = document.createElement('div');
+                recruiterMsg.className = "flex items-start gap-2.5 mt-4";
+                recruiterMsg.innerHTML = `
+                    <span class="text-2xl">👩‍💼</span>
+                    <div class="bg-slate-100 rounded-2xl rounded-tl-none p-3.5 max-w-[85%]">
+                        <p class="text-xs font-semibold text-slate-400 mb-1">Alina</p>
+                        <p class="text-sm text-slate-700">${stepData.feedback}</p>
+                    </div>
+                `;
+                chatBox.appendChild(recruiterMsg);
+                chatBox.scrollTop = chatBox.scrollHeight;
+
+                // Load next question or end
+                setTimeout(() => {
+                    if (activeInterviewIndex < interviewSteps.length) {
+                        const nextStep = interviewSteps[activeInterviewIndex];
+                        const nextQuestionMsg = document.createElement('div');
+                        nextQuestionMsg.className = "flex items-start gap-2.5 mt-4";
+                        nextQuestionMsg.innerHTML = `
+                            <span class="text-2xl">👩‍💼</span>
+                            <div class="bg-slate-100 rounded-2xl rounded-tl-none p-3.5 max-w-[85%]">
+                                <p class="text-xs font-semibold text-slate-400 mb-1">Alina</p>
+                                <p class="text-sm text-slate-700">${nextStep.question}</p>
+                            </div>
+                        `;
+                        chatBox.appendChild(nextQuestionMsg);
+                        chatBox.scrollTop = chatBox.scrollHeight;
+
+                        // Reset interactive options
+                        optionsContainer.innerHTML = `
+                            <button onclick="pickInterviewOption(${activeInterviewIndex + 2}, 'A')" class="w-full text-left p-3 rounded-2xl border border-slate-200 hover:border-brand-500 hover:bg-brand-50 text-slate-700 text-sm font-medium transition-all">
+                                ${nextStep.options[0].text}
+                            </button>
+                            <button onclick="pickInterviewOption(${activeInterviewIndex + 2}, 'B')" class="w-full text-left p-3 rounded-2xl border border-slate-200 hover:border-brand-500 hover:bg-brand-50 text-slate-700 text-sm font-medium transition-all">
+                                ${nextStep.options[1].text}
+                            </button>
+                        `;
+
+                        activeInterviewIndex++;
+                    } else {
+                        // End of interview
+                        const endMsg = document.createElement('div');
+                        endMsg.className = "flex items-start gap-2.5 mt-4";
+                        endMsg.innerHTML = `
+                            <span class="text-2xl">👩‍💼</span>
+                            <div class="bg-emerald-50 rounded-2xl rounded-tl-none p-3.5 max-w-[85%] border border-emerald-100">
+                                <p class="text-xs font-semibold text-emerald-600 mb-1">Alina</p>
+                                <p class="text-sm text-emerald-800 font-medium">Ai completat cu succes simularea! Exersând aceste scenarii, ești acum pregătit să treci cu încredere de orice interviu real de angajare. Mult succes în vacanța de vară!</p>
+                            </div>
+                        `;
+                        chatBox.appendChild(endMsg);
+                        chatBox.scrollTop = chatBox.scrollHeight;
+                        optionsContainer.innerHTML = `
+                            <button onclick="resetInterview()" class="w-full text-center py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-bold transition-all shadow-md">
+                                Reîncepe Simularea de Interviu
+                            </button>
+                        `;
+                    }
+                }, 1000);
+            }, 800);
+        }
+
+        function resetInterview() {
+            activeInterviewIndex = 0;
+            const chatBox = document.getElementById('chat-messages');
+            chatBox.innerHTML = `
+                <div class="flex items-start gap-2.5">
+                    <span class="text-2xl">👩‍💼</span>
+                    <div class="bg-slate-100 rounded-2xl rounded-tl-none p-3.5 max-w-[85%]">
+                        <p class="text-xs font-semibold text-slate-400 mb-1">Alina</p>
+                        <p class="text-sm text-slate-700">Salutare! Mă bucur că vrei să lucrezi cu noi în această vară. Spune-mi, te rog, de ce ai aplicat tocmai pentru un job de vară în detrimentul distracției zilnice?</p>
+                    </div>
+                </div>
+            `;
+            const optionsContainer = document.getElementById('chat-options-container');
+            optionsContainer.innerHTML = `
+                <button onclick="pickInterviewOption(1, 'A')" class="w-full text-left p-3 rounded-2xl border border-slate-200 hover:border-brand-500 hover:bg-brand-50 text-slate-700 text-sm font-medium transition-all">
+                    🚀 "Vreau să îmi cumpăr propriul echipament sportiv și consider că experiența de lucru mă va ajuta mult în cariera viitoare."
+                </button>
+                <button onclick="pickInterviewOption(1, 'B')" class="w-full text-left p-3 rounded-2xl border border-slate-200 hover:border-brand-500 hover:bg-brand-50 text-slate-700 text-sm font-medium transition-all">
+                    💤 "Părinții mei m-au obligat să îmi caut ceva de lucru altfel îmi luau accesul la calculator."
+                </button>
+            `;
+            showNotification("Interviu resetat!", "🔄");
+        }
+
+        // Initialize Window States
+        window.onload = function() {
+            loadQuizQuestion();
+            updateCV();
+        };
+    </script>
+</body>
+</html>
